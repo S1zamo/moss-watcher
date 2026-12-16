@@ -27,7 +27,7 @@ from playwright.sync_api import sync_playwright
 
 # ---------------- CONFIG ----------------
 URL = "https://www.moss.co.uk/sale/shoes"
-NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "change-me-to-something-unique-12345")  # make this long and random
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "moss-shoes-k8f2x91qzp37")  # make this long and random
 CHECK_EVERY_MINUTES = 10
 PRODUCT_LINK_PATTERN = r"-\d{9}$"  # Moss product URLs end in a 9-digit code
 STATE_FILE = Path(__file__).with_name("moss_seen.json")
